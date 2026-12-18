@@ -8,7 +8,7 @@ I always wanted to have my own website, however I did not want to deal with the 
 
 ## Hugo
 
-This website was made using Hugo, a framework made using Go. I was drawn too it as it is open-source and you don't have to interact with the HTML, CSS, and JavaScript. I even have the possibility in the future to completely switch the theme. All I have to do is add markdown files in a certain structure and Hugo will do the rest of the work for me.
+This website was made using Hugo, a framework made using Go. I was drawn to it as it is open-source and you don't have to interact with the HTML, CSS, and JavaScript. I even have the possibility in the future to completely switch the theme. All I have to do is add markdown files in a certain structure and Hugo will do the rest of the work for me.
 
 <!-- {{< github repo="nunocoracao/blowfish" >}} -->
 

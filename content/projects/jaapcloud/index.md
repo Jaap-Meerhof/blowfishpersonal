@@ -24,7 +24,7 @@ The "JaapCloud1.x" is mostly tasked with hosting my personal [Nextcloud](https:/
 * Raspberry Pi 4
 * [LD3007MS Fan](https://nl.aliexpress.com/item/4001026649515.html?spm=a2g0o.order_list.order_list_main.5.5c7b79d2a24yBR&gatewayAdapt=glo2nld)
 * Official Raspberry Pi power supply
-* 32GB micro-USB
+* 32GB micro-SD
 * [1TB Samsung 980 1TB M.2](https://tweakers.net/pricewatch/1663016/samsung-980-1tb.html)
 
 
@@ -36,7 +36,7 @@ The "JaapCloud1.x" is mostly tasked with hosting my personal [Nextcloud](https:/
 ## Pros and Cons
 ### Pros
  1. **Energy Efficient**: The Pi is highly energy efficient mainly due to its ARM processor and efficient design. I have to buy a watt meter, but I suspect it requires about 4 to 10 Watts depending on the load. Something difficult to achieve with an x86 processor (although modern chips are remarkably good now).
- 2. **Cheap**: I was able to get the board cheaply through the University Store as they have priority in shipping, M.2 SDD's are getting really cheap nowadays (60 euros right now).
+ 2. **Cheap**: I was able to get the board cheaply through the University Store as they have priority in shipping, M.2 SSDs are getting really cheap nowadays (60 euros right now).
 ### Cons
  1. **Reliability**: using a M.2 and Micro SD is not really reliable and I have to anticipate that they can break.
  2. **No redundancy**: currently the M.2 is run in RAID0
@@ -49,11 +49,11 @@ Features will be:
 * **Power efficient**: I want low power usage on idle, so no old x86 chips and sketchy hardware with unprofessional firmware!
   * Mini-ATX boards are more power efficient than their ATX counterparts
 * **ECC Memory**: the Pi 4 has ECC memory, this is something I want to keep as I want a reliable professional setup.
-* **Automatic Backups**: currenty backups are done manually about every month (not that great but better than before as I had no backups before).
+* **Automatic Backups**: currently backups are done manually about every month (not that great but better than before as I had no backups before).
 * **Ansible deployment**: using Ansible is a bit overkill, but I want to learn Ansible. It will also allow friends and other people on the internet to quickly deploy a similar setup to mine. 
-*  **Redundancy**: as of writing this I'm not that knowledgeable on modern redundancy strategies, but from what I understand acquiring redundant parity drives should be easy with TrueNAS or UNRAID. **TODO: more research**
-* **Powerful future proof CPU**: I'm still on the hunt for the best CPU within my price range that support ECC memory. AMD seems like the best option however as Intel locks ECC memory on most of their CPU's to make more money by selling the chips as "enterprise XEON" chips.
-* **Tiered Caching**: If HDD's are still economically viable compared to M.2 drives, then I want to have some sort of tiered caching using M.2 drives to get a more responsive Nextcloud instance.
+*  **Redundancy**: as of writing this I'm not that knowledgeable on modern redundancy strategies, but from what I understand acquiring redundant parity drives should be easy with TrueNAS or Unraid. **TODO: more research**
+* **Powerful future proof CPU**: I'm still on the hunt for the best CPU within my price range that support ECC memory. AMD seems like the best option however as Intel locks ECC memory on most of their CPUs to make more money by selling the chips as "enterprise XEON" chips.
+* **Tiered Caching**: If HDDs are still economically viable compared to M.2 drives, then I want to have some sort of tiered caching using M.2 drives to get a more responsive Nextcloud instance.
 
 <!-- ![Alt text](img/pi_closed.jpg "JaapCloud Closed")
 ![Alt text](img/pi_open.jpg "JaapCloud Open") -->
