@@ -36,7 +36,7 @@ smartTOC = true
 
 [homepage]
   layout = "background" # valid options: page, profile, hero, card, background, custom
-  homepageImage = "img/profile_background.gif" # used in: hero, and card
+  homepageImage = "img/profile_background.webp" # used in: hero, and card
   showRecent = true
   showRecentItems = 6
   showMoreLink = false
