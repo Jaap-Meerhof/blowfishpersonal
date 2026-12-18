@@ -23,8 +23,6 @@ I'm a Security Engineer working at Thales Nederland.
 | Master of Science, Computer Science / Cyber Security | University of Twente | 2021 - 2023 |
 
 ## Skills
-I can do anything.
-
 In general I'd say the most important skill I have built up is in general technical **problem-solving** and **collaboration**. 
 
 | Skill | Experience |
